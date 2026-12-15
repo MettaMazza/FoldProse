@@ -1,0 +1,6 @@
+name = "foldprose"
+version = "1.0.0"
+defaultTargets = ["SFT"]
+
+[[lean_lib]]
+name = "SFT"

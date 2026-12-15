@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use FoldProse or its zero-axiom Lean 4 proofs, please cite this work."
+title: "FoldProse: A Zero-Axiom, Self-Hosting Plain-English Programming Language as a Constructive Computational Proof of Smithian Fold Theory"
+authors:
+  - family-names: Smith
+    given-names: Maria
+    affiliation: Ernos Labs
+    orcid: "https://orcid.org/0009-0006-4259-6932"
+url: "https://github.com/MettaMazza/FoldProse"
+repository-code: "https://github.com/MettaMazza/FoldProse"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: "CC-BY-4.0"
