@@ -3,6 +3,7 @@
 **Author:** Maria Smith · Ernos Labs (ORCID: [0009-0006-4259-6932](https://orcid.org/0009-0006-4259-6932))  
 **Correspondence:** [Maria.smith.sftoe@gmail.com](mailto:Maria.smith.sftoe@gmail.com) · **Community:** [SFT Discord](https://discord.gg/QCNkzq6kZC)  
 **Toolchain:** Lean 4.35.0 (`packages = []`, zero Mathlib, zero external libraries, zero classical axioms)  
+**Zenodo Paper:** [DOI `10.5281/zenodo.25249867`](https://doi.org/10.5281/zenodo.25249867) · [`zenodo.org/records/25249867`](https://zenodo.org/records/25249867)  
 **Repositories:** Standalone language repository [`MettaMazza/FoldProse`](https://github.com/MettaMazza/FoldProse) · Parent SFT Lean repository [`MettaMazza/SFT-v4-LEAN-VERIFIED`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED)
 
 ---
@@ -57,7 +58,7 @@ At the implementation boundary, two trust boundaries are explicitly documented r
 ### 1. Build, Zero-Axiom Audit, and Link `boot0` (Lean 4.35.0)
 
 ```bash
-python3 -B build.py \
+python3 -B applications/fold_prose/build.py \
   SFT.Applications.FoldProse.Values SFT.Applications.FoldProse.Types \
   SFT.Applications.FoldProse.Syntax SFT.Applications.FoldProse.Lexer \
   SFT.Applications.FoldProse.Parser SFT.Applications.FoldProse.EmitProse \
@@ -66,7 +67,7 @@ python3 -B build.py \
   SFT.Applications.FoldProse.Compiler SFT.Applications.FoldProse.Soundness \
   SFT.Applications.FoldProse.CodecSoundness SFT.Applications.FoldProse.Admission \
   --native SFT.Applications.FoldProse.Main \
-  --out .build/fold_prose_lean
+  --out applications/fold_prose/.build/fold_prose_lean
 ```
 
 *(In the standalone `MettaMazza/FoldProse` repository, run `./scripts/build_all.sh`.)*
@@ -74,23 +75,24 @@ python3 -B build.py \
 ### 2. Reproduce All 7 Verification Checks (Including 3-Stage Fixpoint & 520 Live SHA-256 Checks)
 
 ```bash
-./verify_fixpoint.sh
+./applications/fold_prose/verify_fixpoint.sh
 ```
 
 ### 3. Run the Flagship Demos
 
 ```bash
 # Demo 1: Hello World & live SFT mathematics (on self-hosted stage2 bytecode)
-./demos/run_hello.sh
+./applications/fold_prose/demos/run_hello.sh
 
 # Demo 2: Play "Fold Labyrinth: Path to the One" interactively (on stage2 bytecode)
-./play_game.sh
+./applications/fold_prose/play_game.sh
 ```
 
 ---
 
 ## Documentation Index
 
+- [**Zenodo Paper (`10.5281/zenodo.25249867`)**](https://doi.org/10.5281/zenodo.25249867) — Complete 12-page peer-review-ready paper (`SFT_PAPER.pdf`), source correspondence, QA receipt, and reproducible source/evidence archive.
 - [**Language Specification (`docs/LANGUAGE_SPEC.md`)**](docs/LANGUAGE_SPEC.md) — Complete FoldProse (`.fp`) lexical grammar, Fluid Prose BNF syntax, SFT type system, all 24 unary and 25 binary operators, guarded failure rules, and annotated examples.
 - [**Formal Proofs & Zero-Axiom Audit (`docs/PROOFS_AND_AUDIT.md`)**](docs/PROOFS_AND_AUDIT.md) — Complete 14-module Lean 4.35.0 proof architecture, zero-axiom methodology, theorem-by-theorem reference with exact line numbers, 5-gate `SFT.Engine` 256-candidate forcing, and honest boundaries.
 - [**Bytecode & SFT-VM Architecture (`docs/BYTECODE_AND_VM.md`)**](docs/BYTECODE_AND_VM.md) — Prefix-free 34-tag codebook (`CompressionPrefix`), `.sftbc` wire format with zero semantic `0`, 25-instruction stack machine specification, and universal codec round-trip proof (`CodecSoundness.lean`).
