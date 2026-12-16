@@ -58,33 +58,33 @@ Smithian Fold Theory (SFT) is a **single monistic mathematical model** derived f
 ### 1. Build, Zero-Axiom Audit (All 24 Pure Modules), and Link `boot0`
 
 ```bash
-./applications/fold_prose/scripts/build_all.sh
+bash scripts/build_all.sh
 ```
 
 ### 2. Reproduce All 7 Verification Checks (Fixpoint, 1,040 Live SHA-256 Digests & All 3 Demos)
 
 ```bash
-./applications/fold_prose/verify_fixpoint.sh
+bash verify_fixpoint.sh
 ```
 
 ### 3. Launch the Interactive `ErnosLabs.com` Demos (Running on Self-Hosted `stage2` Bytecode)
 
 ```bash
 # Unified interactive demo menu:
-./applications/fold_prose/demos/play_demos.sh
+bash demos/play_demos.sh
 
 # Or launch any flagship demo directly:
-./applications/fold_prose/demos/run_hello.sh   # Demo 1: Interactive Welcome & Live SFT Lab
-./applications/fold_prose/play_game.sh         # Demo 2: Fold Labyrinth (4-Chamber Puzzle Game)
-./applications/fold_prose/demos/run_tape.sh    # Demo 3: Autonomous Turing Tape & Halting Resolver
+bash demos/run_hello.sh   # Demo 1: Interactive Welcome & Live SFT Lab
+bash play_game.sh         # Demo 2: Fold Labyrinth (4-Chamber Puzzle Game)
+bash demos/run_tape.sh    # Demo 3: Autonomous Turing Tape & Halting Resolver
 ```
 
 ---
 
 ## Documentation Index
 
-- [**Main Zenodo Paper (Concept DOI `10.5281/zenodo.25249866`)**](https://doi.org/10.5281/zenodo.25249866) — Complete Version 2.0 peer-review-ready paper (`publication/fold-prose/SFT_PAPER.pdf`), source correspondence, QA receipt, and evidence archive.
-- [**Standalone Companion Paper: Autonomous SFT Turing Tape & Halting Resolution**](../../publication/autonomous-turing-tape/manuscript.md) — Dedicated standalone paper (`publication/autonomous-turing-tape/SFT_PAPER.pdf`) covering single-fraction & reversible two-fraction Turing tapes, exact 2-adic halting decidability, certified multi-state perpetual-loop resolution, and `SFT-COMP-CBL-HALTING-001` reconciliation.
+- [**Main Zenodo Paper (Concept DOI `10.5281/zenodo.25249866`)**](https://doi.org/10.5281/zenodo.25249866) — Complete Version 2.0 peer-review-ready paper (`paper/SFT_PAPER.pdf`), source correspondence, QA receipt, and evidence archive.
+- [**Standalone Companion Paper: Autonomous SFT Turing Tape & Halting Resolution**](paper/autonomous-turing-tape/manuscript.md) — Dedicated standalone paper (`paper/autonomous-turing-tape/SFT_PAPER.pdf`) covering single-fraction & reversible two-fraction Turing tapes, exact 2-adic halting decidability, certified multi-state perpetual-loop resolution, and `SFT-COMP-CBL-HALTING-001` reconciliation.
 - [**Language Specification (`docs/LANGUAGE_SPEC.md`)**](docs/LANGUAGE_SPEC.md) — Complete FoldProse (`.fp`) lexical grammar, universal lexical exclusions, Fluid Prose BNF syntax, SFT type system, all 24 unary and 25 binary operators, and demo reference.
 - [**Formal Proofs & Zero-Axiom Audit (`docs/PROOFS_AND_AUDIT.md`)**](docs/PROOFS_AND_AUDIT.md) — Complete 24-pure-module Lean 4.35.0 proof architecture (`46,035` lines, `8,300` declarations, `0` violations), theorem catalog with exact line numbers, dual 5-gate `SFT.Engine` admissions, and host bridge.
 - [**Bytecode & SFT-VM Architecture (`docs/BYTECODE_AND_VM.md`)**](docs/BYTECODE_AND_VM.md) — Prefix-free 34-tag codebook (`CompressionPrefix`), zero-free `.sftbc` wire format, 25-instruction stack machine, and full multi-byte UTF-8 codec round-trip proof.
